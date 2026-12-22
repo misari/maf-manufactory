@@ -119,7 +119,7 @@ window.GALLERY_CARDS = [
       "産業",
       "マロム"
     ],
-    "storyUrl": "",
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668616700727",
     "publishDate": "",
     "sourceFile": "08_自動織機.jpg"
   },
