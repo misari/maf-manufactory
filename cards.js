@@ -197,8 +197,8 @@ window.GALLERY_CARDS = [
     "sourceFile": "13_幌付き三輪オートマタ.jpg"
   },
   {
-    "id": "card-12",
-    "episode": 12,
+    "id": "card-14",
+    "episode": 14,
     "title": "水の街 チャルトナ",
     "image": "assets/card-14.jpg",
     "description": "水の街チャルトナは橋と運河の街。物流の盛んな街ではエルフもカワウソもいっぱい。",
