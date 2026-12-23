@@ -30,6 +30,7 @@ window.GALLERY_CARDS = [
     "tags": [
       "人物",
       "オートマタ",
+      "エルフ",
       "ペレミ"
     ],
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668535129683",
@@ -45,6 +46,7 @@ window.GALLERY_CARDS = [
     "tags": [
       "人物",
       "オートマタ",
+      "エルフ",
       "ペレミ"
     ],
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668535183758",
@@ -173,6 +175,7 @@ window.GALLERY_CARDS = [
     "description": "マロムは製粉の街。周辺の麦畑から麦が集まり蒸気機関で製粉されます。もちろん麦畑で働くのはウサギ族たち。",
     "tags": [
       "産業",
+      "街",
       "マロム"
     ],
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668617317466",
@@ -187,11 +190,25 @@ window.GALLERY_CARDS = [
     "description": "博士の三輪オートマタがマイナーチェンジ。その経緯はお話で。",
     "tags": [
       "機巧",
-      "オートマタ",
-      "マロム"
+      "オートマタ"
     ],
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668617442239",
     "publishDate": "2026-12-22",
     "sourceFile": "13_幌付き三輪オートマタ.jpg"
+  },
+  {
+    "id": "card-12",
+    "episode": 12,
+    "title": "水の街 チャルトナ",
+    "image": "assets/card-14.jpg",
+    "description": "水の街チャルトナは橋と運河の街。物流の盛んな街ではエルフもカワウソもいっぱい。",
+    "tags": [
+      "産業",
+      "街",
+      "チャルトナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995182928",
+    "publishDate": "2026-12-23",
+    "sourceFile": "14_水の街チャルトナ.jpg"
   }
 ];
