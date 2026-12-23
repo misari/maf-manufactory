@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 13
+  "maxPublishedEpisode": 14
 };
 window.GALLERY_CARDS = [
   {
