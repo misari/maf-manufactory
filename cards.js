@@ -199,16 +199,16 @@ window.GALLERY_CARDS = [
   {
     "id": "card-14",
     "episode": 14,
-    "title": "水の街 チャルトナ",
+    "title": "水の街 チャトルナ",
     "image": "assets/card-14.jpg",
-    "description": "水の街チャルトナは橋と運河の街。物流の盛んな街ではエルフもカワウソもいっぱい。",
+    "description": "水の街チャトルナは橋と運河の街。物流の盛んな街ではエルフもカワウソもいっぱい。",
     "tags": [
       "産業",
       "街",
-      "チャルトナ"
+      "チャトルナ"
     ],
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995182928",
     "publishDate": "2026-12-23",
-    "sourceFile": "14_水の街チャルトナ.jpg"
+    "sourceFile": "14_水の街チャトルナ.jpg"
   }
 ];
