@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 14
+  "maxPublishedEpisode": 16
 };
 window.GALLERY_CARDS = [
   {
@@ -210,5 +210,34 @@ window.GALLERY_CARDS = [
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995182928",
     "publishDate": "2026-12-23",
     "sourceFile": "14_水の街チャトルナ.jpg"
+  },
+  {
+    "id": "card-15",
+    "episode": 15,
+    "title": "荷船",
+    "image": "assets/card-15.jpg",
+    "description": "運河の街では舟も交通手段。オートマタと同じかそれ以上に舟が行き交っています。\nカワウソ達は泳ぎます。",
+    "tags": [
+      "産業",
+      "チャトルナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995236751",
+    "publishDate": "2026-12-24",
+    "sourceFile": "15_荷船.jpg"
+  },
+  {
+    "id": "card-16",
+    "episode": 16,
+    "title": "石炭屋の主人",
+    "image": "assets/card-16.jpg",
+    "description": "チャトルナで働く人たちは朗らかで「しゃあねえなあ」。賑やかなカワウソ族のみんなと暮らすとちょっとうつるのかも。",
+    "tags": [
+      "人物",
+      "産業",
+      "チャトルナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995282776",
+    "publishDate": "2026-12-25",
+    "sourceFile": "16_石炭屋の主人.jpg"
   }
 ];
