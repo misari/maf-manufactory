@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 14
+  "maxPublishedEpisode": 15
 };
 window.GALLERY_CARDS = [
   {
@@ -89,7 +89,8 @@ window.GALLERY_CARDS = [
     "description": "博士の改造三輪オートマタは、元々うさぎ族たちの農作業を楽にするためにマフ博士が作ったもの。安価なクズ石炭でもことこと走る、お役立ちオートマタ。",
     "tags": [
       "機巧",
-      "オートマタ"
+      "オートマタ",
+      "乗り物"
     ],
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668616244428",
     "publishDate": "",
@@ -190,7 +191,8 @@ window.GALLERY_CARDS = [
     "description": "博士の三輪オートマタがマイナーチェンジ。その経緯はお話で。",
     "tags": [
       "機巧",
-      "オートマタ"
+      "オートマタ",
+      "乗り物"
     ],
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668617442239",
     "publishDate": "2026-12-22",
@@ -210,5 +212,34 @@ window.GALLERY_CARDS = [
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995182928",
     "publishDate": "2026-12-23",
     "sourceFile": "14_水の街チャトルナ.jpg"
+  },
+  {
+    "id": "card-15",
+    "episode": 15,
+    "title": "荷船",
+    "image": "assets/card-15.jpg",
+    "description": "運河の街では舟も交通手段。オートマタと同じかそれ以上に舟が行き交っています。\nカワウソ達は泳ぎます。",
+    "tags": [
+      "チャトルナ",
+      "乗り物"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995182928",
+    "publishDate": "2026-12-24",
+    "sourceFile": "15_荷船.jpg"
+  },
+  {
+    "id": "card-16",
+    "episode": 16,
+    "title": "石炭屋の主人",
+    "image": "assets/card-16.jpg",
+    "description": "",
+    "tags": [
+      "チャトルナ",
+      "人物",
+      "産業"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995282776",
+    "publishDate": "2026-12-25",
+    "sourceFile": "16_石炭屋の主人.jpg"
   }
 ];
