@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 16
+  "maxPublishedEpisode": 17
 };
 window.GALLERY_CARDS = [
   {
@@ -239,5 +239,19 @@ window.GALLERY_CARDS = [
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995282776",
     "publishDate": "2026-12-25",
     "sourceFile": "16_石炭屋の主人.jpg"
+  },
+  {
+    "id": "card-17",
+    "episode": 17,
+    "title": "カワウソ族",
+    "image": "assets/card-17.jpg",
+    "description": "いつでもちゃぶちゃぷしています。ワイワイしながら働いたりちょっぴりいい加減だったり。それも個性。",
+    "tags": [
+      "人物",
+      "チャトルナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995381521",
+    "publishDate": "2026-12-28",
+    "sourceFile": "17_カワウソ族.jpg"
   }
 ];
