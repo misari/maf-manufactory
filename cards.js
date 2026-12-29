@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 17
+  "maxPublishedEpisode": 18
 };
 window.GALLERY_CARDS = [
   {
@@ -253,5 +253,20 @@ window.GALLERY_CARDS = [
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995381521",
     "publishDate": "2026-12-28",
     "sourceFile": "17_カワウソ族.jpg"
+  },
+  {
+    "id": "card-18",
+    "episode": 18,
+    "title": "荷揚げ機",
+    "image": "assets/card-18.jpg",
+    "description": "重たい石炭をふにゃっとしたカワウソ族が持ち上げるのはなかなか大変。荷揚げ機がないと全然終わらない仕事です。",
+    "tags": [
+      "機巧",
+      "産業",
+      "チャトルナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995443059",
+    "publishDate": "2026-12-29",
+    "sourceFile": "18_荷揚げ機.jpg"
   }
 ];
