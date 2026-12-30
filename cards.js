@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 18
+  "maxPublishedEpisode": 19
 };
 window.GALLERY_CARDS = [
   {
@@ -268,5 +268,19 @@ window.GALLERY_CARDS = [
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995443059",
     "publishDate": "2026-12-29",
     "sourceFile": "18_荷揚げ機.jpg"
+  },
+  {
+    "id": "card-19",
+    "episode": 19,
+    "title": "石炭倉庫",
+    "image": "assets/card-19.jpg",
+    "description": "舟やオートマタで輸送されてきた石炭は、この街で商品の形になって国中に流通していきます。",
+    "tags": [
+      "産業",
+      "チャトルナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995489430",
+    "publishDate": "2026-12-30",
+    "sourceFile": "19_石炭倉庫.jpg"
   }
 ];
