@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 19
+  "maxPublishedEpisode": 20
 };
 window.GALLERY_CARDS = [
   {
@@ -282,5 +282,19 @@ window.GALLERY_CARDS = [
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995489430",
     "publishDate": "2026-12-30",
     "sourceFile": "19_石炭倉庫.jpg"
+  },
+  {
+    "id": "card-20",
+    "episode": 20,
+    "title": "帆布屋",
+    "image": "assets/card-20.jpg",
+    "description": "水運の街では欠かせない防水布。リゲルには初めて見る手仕事。",
+    "tags": [
+      "産業",
+      "チャトルナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995540727",
+    "publishDate": "2026-12-31",
+    "sourceFile": "20_帆布屋.jpg"
   }
 ];
