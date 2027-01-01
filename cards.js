@@ -4,7 +4,7 @@ window.GALLERY_CONFIG = {
   "workTitle": "うさぎ博士とちびエルフと三輪オートマタ",
   "workUrl": "https://kakuyomu.jp/works/11054822668534258230",
   "sampleMode": false,
-  "maxPublishedEpisode": 20
+  "maxPublishedEpisode": 21
 };
 window.GALLERY_CARDS = [
   {
@@ -296,5 +296,19 @@ window.GALLERY_CARDS = [
     "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995540727",
     "publishDate": "2026-12-31",
     "sourceFile": "20_帆布屋.jpg"
+  },
+  {
+    "id": "card-21",
+    "episode": 21,
+    "title": "油屋",
+    "image": "assets/card-21.jpg",
+    "description": "マフ博士のご褒美ショップ。食用からオートマタ用まで、よりどりみどり！",
+    "tags": [
+      "産業",
+      "チャトルナ"
+    ],
+    "storyUrl": "https://kakuyomu.jp/works/11054822668534258230/episodes/11054822668995588397",
+    "publishDate": "2027-01-01",
+    "sourceFile": "21_油屋.jpg"
   }
 ];
